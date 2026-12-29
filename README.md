@@ -1,10 +1,22 @@
-[![组胚修炼场 · 组织学与胚胎学 · 章节练习与错题复盘](showcase/cover.jpg)](https://delermanboy.github.io/histology-quiz/)
+<a href="https://delermanboy.github.io/histology-quiz/"><img width="100%" src="reel/cover.jpg" alt="组胚修炼场"></a>
 
-# 组胚修炼场
+<p align="center"><a href="https://delermanboy.github.io/histology-quiz/"><img width="32.8%" src="reel/open.svg" alt="进入题库"></a><a href="https://delermanboy.github.io/histology-quiz/reel/#demo"><img width="32.8%" src="reel/play.svg" alt="移动镜头"></a><a href="https://delermanboy.github.io/histology-quiz/reel/#film"><img width="32.8%" src="reel/watch.svg" alt="短片 00:13"></a></p>
 
 把 628 道组织学与胚胎学练习按章节排开，方便逐章练习和考前复盘。
 
-**[↗ 在线体验](https://delermanboy.github.io/histology-quiz/)**　 ·　 [界面预览](#界面预览)　 ·　 [本地运行](#本地运行)
+## 把切片拉近一点
+
+移动镜头，调整倍率，观察插画里的腺体轮廓。 [打开交互演示 ↗](https://delermanboy.github.io/histology-quiz/reel/#demo)
+
+<a href="https://delermanboy.github.io/histology-quiz/reel/#demo"><img width="100%" src="reel/interaction.gif" alt="把切片拉近一点"></a>
+
+<sub>教学插画，仅用于演示缩放。</sub>
+
+## 给题目加一颗星
+
+进入上皮组织这一章，收藏需要回看的题目，再翻到下一题。 [观看 13 秒实录 ↗](https://delermanboy.github.io/histology-quiz/reel/#film)
+
+<a href="https://delermanboy.github.io/histology-quiz/reel/#film"><img width="100%" src="reel/live.gif" alt="打开章节列表 · 进入上皮组织，收藏题目 · 翻到下一道题"></a>
 
 ## 从一张切片开始
 
@@ -12,13 +24,14 @@
 
 [查看题库文件](questions.json)
 
-## 界面预览
+<details>
+<summary>展开原始界面截图</summary>
 
 | 章节选择 | 练习进度 |
 | :---: | :---: |
 | [![章节选择](showcase/detail.jpg)](showcase/detail.jpg) | [![练习进度](showcase/home.jpg)](showcase/home.jpg) |
 
-<sub>封面为主题插画，仅作视觉展示。上方两图为项目界面截图。</sub>
+</details>
 
 ## 本地运行
 
