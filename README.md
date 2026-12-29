@@ -1,4 +1,4 @@
-[![组胚修炼场 · 组织学与胚胎学 · 章节练习与错题复盘](showcase/cover.svg)](https://delermanboy.github.io/histology-quiz/)
+[![组胚修炼场 · 组织学与胚胎学 · 章节练习与错题复盘](showcase/cover.jpg)](https://delermanboy.github.io/histology-quiz/)
 
 # 组胚修炼场
 
@@ -6,15 +6,19 @@
 
 **[↗ 在线体验](https://delermanboy.github.io/histology-quiz/)**　 ·　 [界面预览](#界面预览)　 ·　 [本地运行](#本地运行)
 
-## 从这里开始
+## 从一张切片开始
 
-从「门派修炼」选上皮组织或结缔组织。第一轮结束后，到「破绽复盘」重做错题。想打乱章节顺序时，选「乱序修炼」。
+看完一章，先用章节题检查自己能否辨认结构，再用乱序题检验能否区分相近概念。遇到容易混淆的题目，可以收藏起来集中复习。
+
+[查看题库文件](questions.json)
 
 ## 界面预览
 
 | 章节选择 | 练习进度 |
 | :---: | :---: |
 | [![章节选择](showcase/detail.jpg)](showcase/detail.jpg) | [![练习进度](showcase/home.jpg)](showcase/home.jpg) |
+
+<sub>封面为主题插画，仅作视觉展示。上方两图为项目界面截图。</sub>
 
 ## 本地运行
 
