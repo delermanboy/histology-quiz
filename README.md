@@ -1,6 +1,6 @@
 <a href="https://delermanboy.github.io/histology-quiz/"><img width="100%" src="reel/cover.jpg" alt="组胚修炼场"></a>
 
-<p align="center"><a href="https://delermanboy.github.io/histology-quiz/"><img width="32.8%" src="reel/open.svg" alt="进入题库"></a><a href="https://delermanboy.github.io/histology-quiz/reel/#demo"><img width="32.8%" src="reel/play.svg" alt="移动镜头"></a><a href="https://delermanboy.github.io/histology-quiz/reel/#film"><img width="32.8%" src="reel/watch.svg" alt="短片 00:13"></a></p>
+<p align="center"><a href="https://delermanboy.github.io/histology-quiz/"><img width="32.8%" src="reel/open.svg" alt="进入题库"></a><a href="https://delermanboy.github.io/histology-quiz/reel/#demo"><img width="32.8%" src="reel/play.svg" alt="移动镜头"></a><a href="https://delermanboy.github.io/delermanboy/watch/histology-quiz/"><img width="32.8%" src="reel/watch.svg" alt="短片 00:13"></a></p>
 
 把 628 道组织学与胚胎学练习按章节排开，方便逐章练习和考前复盘。
 
@@ -42,3 +42,7 @@ python -m http.server 8000
 ~~~
 
 打开 [本地页面](http://localhost:8000/index.html)。入口文件为 [`index.html`](index.html)。
+
+---
+
+<sub>[作品放映室](https://delermanboy.github.io/delermanboy/)　 /　 [全部 14 部短片](https://delermanboy.github.io/delermanboy/#works)　 ·　 接着看　[组胚大题背诵 ↗](https://delermanboy.github.io/delermanboy/watch/histology-memorization/)</sub>
